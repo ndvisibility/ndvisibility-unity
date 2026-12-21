@@ -1,0 +1,27 @@
+{
+  "name": "com.ndvisibility.metrics",
+  "version": "1.0.0",
+  "displayName": "NDVisibility Custom Metrics",
+  "description": "Official Unity SDK for sending batched, idempotent custom gameplay and funnel metrics to NDVisibility (https://www.ndvisibility.com).",
+  "unity": "2021.3",
+  "documentationUrl": "https://www.ndvisibility.com/developers/custom-metrics",
+  "changelogUrl": "https://github.com/ndvisibility/ndvisibility-unity/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/ndvisibility/ndvisibility-unity/blob/main/LICENSE.md",
+  "license": "MIT",
+  "keywords": [
+    "ndvisibility",
+    "analytics",
+    "metrics",
+    "telemetry",
+    "indie",
+    "gamedev"
+  ],
+  "author": {
+    "name": "NDVisibility",
+    "url": "https://www.ndvisibility.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ndvisibility/ndvisibility-unity.git"
+  }
+}

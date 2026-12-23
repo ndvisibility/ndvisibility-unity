@@ -1,5 +1,7 @@
 # NDVisibility Custom Metrics SDK for Unity
 
+[![openupm](https://img.shields.io/npm/v/com.ndvisibility.metrics?label=openupm&registry_uri=https://package.openupm.com)](https://openupm.com/packages/com.ndvisibility.metrics/)
+
 Official open-source Unity Package Manager (UPM) SDK (`com.ndvisibility.metrics`) for sending custom gameplay, demo funnel, and performance metrics to **[NDVisibility](https://www.ndvisibility.com)** and charting them alongside your page views, favorites, and store click-throughs.
 
 - **Zero external dependencies** — no Newtonsoft.Json required; uses `UnityWebRequest` and works across **Desktop, Mobile, and WebGL**.
@@ -11,7 +13,13 @@ Official open-source Unity Package Manager (UPM) SDK (`com.ndvisibility.metrics`
 
 ## Installation
 
-### Option 1: Unity Package Manager (Git URL — Recommended)
+### Option 1: OpenUPM CLI (Recommended)
+```bash
+openupm add com.ndvisibility.metrics
+```
+View on OpenUPM: https://openupm.com/packages/com.ndvisibility.metrics/
+
+### Option 2: Unity Package Manager (Git URL)
 1. Open Unity → **Window → Package Manager**.
 2. Click the **`+`** button → **Add package from git URL...**
 3. Paste:
